@@ -713,3 +713,78 @@ progress {
      display: block;
      height: inherit;
  }
+
+
+// Personal name styling
+.profile .name {
+  font-size: 2.4rem;
+  font-weight: 500;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+}
+
+// Repository grid
+.repository-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.35rem;
+  max-width: 760px;
+  margin: 1.5rem auto;
+}
+
+.repository-grid .repo {
+  width: 100%;
+  height: 100%;
+  padding: 0.75rem !important;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 8px;
+  transition: transform 0.2s ease;
+}
+
+.repository-grid .repo:hover {
+  transform: translateY(-3px);
+}
+
+.repository-grid .repo a {
+  text-decoration: none;
+}
+
+@media (max-width: 576px) {
+  .repository-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Teaching page */
+
+.teaching-list {
+  max-width: 850px;
+  margin: 1.5rem auto;
+}
+
+.teaching-item {
+  padding: 0.5rem 0 1.5rem;
+  margin-bottom: 3rem;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+.teaching-item:last-child {
+  border-bottom: none;
+}
+
+.teaching-item h3 {
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+}
+
+.teaching-item .teaching-meta {
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
+  margin-bottom: 0.6rem;
+}
+
+.teaching-item p {
+  line-height: 1.65;
+}
